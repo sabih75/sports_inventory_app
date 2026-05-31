@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177176798662",
+    "project_id": "sports-database-91629",
+    "storage_bucket": "sports-database-91629.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177176798662:android:42dba4da98552818cf3ec7",
+        "android_client_info": {
+          "package_name": "com.example.sports_inventory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTwqWuLKsf5z2RpRaQJYHFDdeugcTuByk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

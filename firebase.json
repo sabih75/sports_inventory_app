@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "inventoryapp-9ea48",
+          "appId": "1:265481330055:android:18bf061be58a2275440722",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "inventoryapp-9ea48",
+          "configurations": {
+            "android": "1:265481330055:android:18bf061be58a2275440722",
+            "web": "1:265481330055:web:6b94ebbc933b3d16440722"
+          }
+        }
+      }
+    }
+  },
+ "hosting": {
+    "public": "build/web",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+  
+}

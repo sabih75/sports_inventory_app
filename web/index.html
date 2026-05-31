@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Flutter base path -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="sports_inventory_app">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>sports_inventory_app</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-database.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-analytics.js"></script>
+
+  <!-- Firebase Configuration -->
+  <script>
+     const firebaseConfig = {
+    apiKey: "AIzaSyB4XRtUl1m_b6Q926fwdIbP42xbqt129Vo",
+    authDomain: "sports-database-91629.firebaseapp.com",
+    databaseURL: "https://sports-database-91629-default-rtdb.firebaseio.com",
+    projectId: "sports-database-91629",
+    storageBucket: "sports-database-91629.firebasestorage.app",
+    messagingSenderId: "177176798662",
+    appId: "1:177176798662:web:7437b56e8dd62447cf3ec7",
+    measurementId: "G-7DYNJS7LWS"
+  };
+
+    // Initialize Firebase
+   const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+  </script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('firebase-messaging-sw.js')
+      .then((registration) => {
+        console.log('🔥 Service Worker registered:', registration);
+      }).catch((err) => {
+        console.log('🚫 Service Worker registration failed:', err);
+      });
+  }
+</script>
+
+</body>
+</html>
